@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Event Details Section -->
+  <section class="event-details">
+    <h1>🚀 Tech Innovators Meetup 2026</h1>
+    <p class="date">📅 March 15, 2026</p>
+    <p class="location">📍 Bangalore, India</p>
+    <p class="description">
+      Join industry experts and innovators for a full day of talks, networking,
+      and hands-on workshops focused on emerging technologies.
+    </p>
+  </section>
+
+  <!-- Registration Form -->
+  <section class="form-section" id="formSection">
+    <h2>Register Now</h2>
+
+    <form id="registrationForm" novalidate>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </section>
+
+  <!-- Confirmation Screen -->
+  <section class="confirmation" id="confirmationSection">
+    <h2>✅ Registration Successful!</h2>
+    <p>Thank you for registering. We look forward to seeing you at the event.</p>
+    <div class="summary">
+      <p><strong>Name:</strong> <span id="confirmName"></span></p>
+      <p><strong>Email:</strong> <span id="confirmEmail"></span></p>
+      <p><strong>Phone:</strong> <span id="confirmPhone"></span></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
